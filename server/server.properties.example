@@ -1,0 +1,27 @@
+#Minecraft server properties
+accepts-transfers=false
+allow-flight=false
+allow-nether=true
+broadcast-console-to-ops=true
+broadcast-rcon-to-ops=true
+difficulty=normal
+enable-command-block=true
+enable-rcon=true
+enable-status=true
+enforce-secure-profile=false
+gamemode=survival
+generate-structures=true
+hardcore=false
+level-name=consciousness-world
+level-type=minecraft\:normal
+max-players=2
+motd=Consciousness Experiment
+online-mode=false
+op-permission-level=4
+pvp=false
+rcon.password=CHANGE_ME
+rcon.port=25575
+server-port=25565
+spawn-protection=0
+view-distance=10
+simulation-distance=10

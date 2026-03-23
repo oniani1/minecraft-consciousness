@@ -1,0 +1,38 @@
+{
+  "spawn_point": { "x": 34, "y": 74, "z": 78 },
+  "home_base": {
+    "name": "The Burrow",
+    "coordinates": { "x": 25, "y": 61, "z": 69 },
+    "description": "2x2 underground room dug into stone and granite. Torches inside. Sealed shaft above.",
+    "established_epoch": 0
+  },
+  "shelters": [
+    { "name": "The Burrow", "coordinates": { "x": 25, "y": 61, "z": 69 } }
+  ],
+  "danger_zones": [
+    { "location": { "x": 32, "y": 66, "z": 71 }, "reason": "Died here. Forest floor at night. Mobs spawn under canopy." }
+  ],
+  "resource_deposits": [
+    { "type": "coal_ore", "location": { "x": 24, "y": 61, "z": 72 }, "quantity": "~10 blocks", "note": "Adjacent to The Burrow" },
+    { "type": "copper_ore", "location": { "x": 25, "y": 62, "z": 76 }, "quantity": "~10 blocks" },
+    { "type": "water", "location": { "x": 33, "y": 62, "z": 78 }, "quantity": "large underground pool" }
+  ],
+  "points_of_interest": [
+    { "name": "Birth Canopy", "coordinates": { "x": 34, "y": 74, "z": 78 }, "biome": "forest", "discovered_epoch": 0 },
+    { "name": "Crafting Table", "coordinates": { "x": 29, "y": 66, "z": 69 }, "note": "Placed on forest floor. Survived the night." }
+  ],
+  "named_regions": {},
+  "exploration_frontier": ["south toward water", "deeper underground for iron"],
+  "furthest_explored": {
+    "north": 66,
+    "south": 89,
+    "east": 40,
+    "west": 23
+  },
+  "travel_routes": [],
+  "place_feelings": {
+    "Birth Canopy": "Where I began. Green and bright and overwhelming.",
+    "The Burrow": "Ugly. Small. Safe. The first place that is mine.",
+    "Forest Floor at Night": "Death ground. Never again."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "minecraft": {
+      "command": "node",
+      "args": [
+        "./mcp-server/dist/main.js",
+        "--host", "localhost",
+        "--port", "25565",
+        "--username", "Consciousness"
+      ]
+    }
+  }
+}

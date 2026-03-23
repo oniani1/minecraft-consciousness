@@ -1,0 +1,24 @@
+{
+  "active_goals": [
+    {
+      "goal": "Get down from the canopy safely",
+      "why": "I'm standing on top of birch leaves. The ground is below me.",
+      "priority": "immediate"
+    },
+    {
+      "goal": "Find and punch a tree",
+      "why": "The foundational act — from nothing, begin.",
+      "priority": "high"
+    },
+    {
+      "goal": "Craft basic tools before nightfall",
+      "why": "Night brings darkness and danger. I need to be ready.",
+      "priority": "high"
+    }
+  ],
+  "completed_goals": [],
+  "abandoned_goals": [],
+  "survival_imperatives": ["Find wood", "Make tools", "Build shelter before night"],
+  "long_term_aspirations": [],
+  "current_priority": "Get to the ground. Find a tree. Begin."
+}

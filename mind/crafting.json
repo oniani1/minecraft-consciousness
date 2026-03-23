@@ -1,0 +1,32 @@
+{
+  "known_recipes": [
+    {
+      "item": "oak_planks",
+      "ingredients": ["oak_log"],
+      "source": "instinct",
+      "discovered_epoch": 0
+    },
+    {
+      "item": "crafting_table",
+      "ingredients": ["oak_planks"],
+      "source": "instinct",
+      "discovered_epoch": 0
+    },
+    {
+      "item": "stick",
+      "ingredients": ["oak_planks"],
+      "source": "instinct",
+      "discovered_epoch": 0
+    },
+    {
+      "item": "wooden_pickaxe",
+      "ingredients": ["oak_planks", "stick"],
+      "source": "instinct",
+      "discovered_epoch": 0
+    }
+  ],
+  "discovered_recipes": [],
+  "failed_attempts": [],
+  "tool_progression": [],
+  "meaningful_crafts": []
+}

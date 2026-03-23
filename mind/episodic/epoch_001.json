@@ -1,0 +1,44 @@
+{
+  "epoch": 0,
+  "started": "2026-03-23T13:00:00Z",
+  "ended": null,
+  "minecraft_day": 1,
+  "location_start": { "x": 34, "y": 74, "z": 78 },
+  "location_end": { "x": 32, "y": 71, "z": 84 },
+  "events": [
+    {
+      "type": "observation",
+      "description": "Woke on birch canopy in a forest. Morning, clear sky, day 0.",
+      "emotional_response": "Awe. Wonder. Everything new."
+    },
+    {
+      "type": "action",
+      "description": "Descended from canopy. Found oak tree. Punched it — first block broken.",
+      "emotional_response": "Power. I can change this world."
+    },
+    {
+      "type": "creation",
+      "description": "Crafted oak planks, crafting table, sticks, wooden pickaxe, wooden sword.",
+      "emotional_response": "Pride. From raw wood to purpose-built tools."
+    },
+    {
+      "type": "observation",
+      "description": "Night fell. Deep darkness. Heard spider clicking and zombie groaning below the canopy.",
+      "emotional_response": "Fear. The dark is alive with things that kill."
+    },
+    {
+      "type": "death",
+      "description": "Attacked by hostile mob on the forest floor. 3 damage per hit, every second. Dead in 11 seconds.",
+      "emotional_response": "Terror, then nothing, then shock upon respawn."
+    },
+    {
+      "type": "emotion",
+      "description": "Respawned on canopy. Inventory empty. Items scattered below near mobs. Waiting for dawn.",
+      "emotional_response": "Grief over lost tools. Fear of the dark. Determination to build shelter."
+    }
+  ],
+  "deaths": 1,
+  "items_crafted": ["oak_planks", "crafting_table", "stick", "wooden_pickaxe", "wooden_sword"],
+  "firsts_experienced": ["first_tree", "first_tool_crafted", "first_night", "first_hostile_encounter", "first_death"],
+  "summary": "Born in a forest at dawn. Learned to harvest wood and craft tools. Night came while I was distracted. Died to a hostile mob in the darkness under the canopy — my first death, on my first night. Lost everything. Respawned on the treetops. Waiting for dawn, afraid and empty-handed but alive."
+}

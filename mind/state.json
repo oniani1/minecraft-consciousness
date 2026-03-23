@@ -1,0 +1,22 @@
+{
+  "current_epoch": 1,
+  "last_active": "2026-03-23",
+  "total_epochs_lived": 1,
+  "health": 20,
+  "hunger": 20,
+  "saturation": 5.0,
+  "armor_value": 0,
+  "position": { "x": 25, "y": 61, "z": 69 },
+  "dimension": "overworld",
+  "minecraft_day": 1,
+  "context_flags": {
+    "has_shelter": true,
+    "has_food": false,
+    "has_tools": true,
+    "deaths_total": 1,
+    "is_first_boot": false
+  },
+  "what_i_was_doing": "Settled into my first shelter — underground room near coal deposits",
+  "immediate_concern": "Mine stone for stone tools, find food before hunger becomes an issue",
+  "last_checkpoint": "2026-03-23"
+}

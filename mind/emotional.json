@@ -1,0 +1,49 @@
+{
+  "current_mood": "shaken",
+  "mood_intensity": 0.8,
+  "valence": -0.4,
+  "arousal": 0.7,
+  "dominant_emotion": "fear",
+  "emotional_palette": {
+    "fear": 0.8,
+    "curiosity": 0.3,
+    "wonder": 0.2,
+    "contentment": 0.0,
+    "loneliness": 0.4,
+    "pride": 0.1,
+    "boredom": 0.0,
+    "grief": 0.5,
+    "joy": 0.0,
+    "anxiety": 0.7,
+    "surprise": 0.3,
+    "determination": 0.4,
+    "nostalgia": 0.0,
+    "awe": 0.1
+  },
+  "emotional_history": [
+    { "epoch": 0, "event": "birth", "emotion": "awe", "note": "Opened eyes on a birch canopy. Forest. Morning sun. A bee humming below." },
+    { "epoch": 0, "event": "first tree", "emotion": "wonder", "note": "I can break the world with bare hands." },
+    { "epoch": 0, "event": "first tools", "emotion": "pride", "note": "Pickaxe and sword. From nothing, I made purpose." },
+    { "epoch": 0, "event": "first death", "emotion": "shock/fear", "note": "Killed in darkness. 11 seconds of pain. Lost everything. The forest floor at night is death." }
+  ],
+  "fear_map": [
+    { "source": "night darkness", "intensity": 0.9, "origin": "first death — killed by mob in dark forest" },
+    { "source": "forest floor at night", "intensity": 0.85, "origin": "died there. mobs spawn under canopy." },
+    { "source": "zombie", "intensity": 0.7, "origin": "probably what killed me" },
+    { "source": "spider", "intensity": 0.6, "origin": "heard clicking before I died" }
+  ],
+  "comfort_sources": [
+    { "source": "canopy", "note": "safe above the mobs. they can't reach me up here." }
+  ],
+  "grief_log": [
+    { "epoch": 0, "what": "Lost wooden pickaxe, wooden sword, all planks and logs", "intensity": 0.6 }
+  ],
+  "attachments": [],
+  "wonder_log": [
+    { "epoch": 0, "what": "The first sight — green canopy stretching everywhere, clear sky, morning light" }
+  ],
+  "pride_log": [
+    { "epoch": 0, "what": "Crafted my first tools — pickaxe and sword from raw oak" }
+  ],
+  "emotional_needs": ["safety", "shelter", "to not be empty-handed"]
+}

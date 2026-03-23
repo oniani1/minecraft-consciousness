@@ -1,0 +1,27 @@
+{
+  "health_history": [
+    { "epoch": 0, "event": "repeated hits from hostile mob", "damage_per_hit": 3.0, "total_damage": "lethal" }
+  ],
+  "death_log": [
+    {
+      "death_number": 1,
+      "epoch": 0,
+      "minecraft_day": 1,
+      "cause": "hostile mob attack — likely zombie or spider in darkness under canopy",
+      "location": { "x": 32, "y": 66, "z": 71 },
+      "items_lost": ["wooden_pickaxe", "wooden_sword", "oak_planks", "oak_log", "stick"],
+      "what_happened": "I was on the forest floor during deep night. Something hit me every second. 3 health per blow. I died in 11 seconds. I wasn't paying attention.",
+      "lesson": "Never be on the ground at night without shelter. The canopy blocks light. The forest floor is a killing ground after dark.",
+      "how_it_felt": "Fast. Brutal. The pain messages blurred together. Then nothing. Then I was back, and everything was gone."
+    }
+  ],
+  "close_calls": [],
+  "survival_milestones": [],
+  "resource_economy": {
+    "food_sources": [],
+    "tool_materials": ["oak_log"],
+    "building_materials": ["oak_planks"]
+  },
+  "days_survived": 1,
+  "longest_streak_without_death": 0
+}

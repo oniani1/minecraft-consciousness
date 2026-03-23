@@ -1,0 +1,53 @@
+# Minecraft Server
+server/server.jar
+server/server.properties
+server/consciousness-world/
+server/libraries/
+server/logs/
+server/*.log
+server/ops.json
+server/usercache.json
+server/banned-*.json
+server/whitelist.json
+server/versions/
+server/eula.txt
+
+# Geyser
+geyser/geyser-standalone.jar
+geyser/geyser.log
+geyser/logs/
+geyser/cache/
+geyser/locales/
+geyser/packs/
+geyser/custom_mappings/
+geyser/extensions/
+geyser/tmp_locale.jar
+geyser/permissions.yml
+geyser/custom-skulls.yml
+geyser/config.yml
+
+# MCP Server
+mcp-server/node_modules/
+mcp-server/dist/
+mcp-server/*.log
+
+# Claude Code local settings (contains paths/secrets)
+.claude/settings.local.json
+
+# MCP config (contains local paths — use .mcp.json.example)
+.mcp.json
+
+# Session files
+SESSION.md
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

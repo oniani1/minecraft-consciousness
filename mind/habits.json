@@ -1,0 +1,13 @@
+{
+  "morning_routine": [],
+  "evening_routine": [],
+  "behavioral_patterns": [],
+  "preferences": {
+    "mining_style": null,
+    "building_style": null,
+    "exploration_style": null,
+    "risk_tolerance": null
+  },
+  "rituals": [],
+  "comfort_behaviors": []
+}
